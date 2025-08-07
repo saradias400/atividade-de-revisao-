@@ -1,1 +1,35 @@
-/* Add styles here */
+body {
+    background-color: #f02e2e;
+    font-family: Arial, sans-serif;
+    color: #000000d3;
+    text-align: center;
+    padding: 20px;
+}
+
+h1 {
+    font-size: 36px;
+    color: #020005;
+    background-color: #00000000;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h2 {
+    color: #5ac41300;
+    margin-top: 20px;
+}
+
+.imagem {
+    width: 500px;
+    height: auto;
+    border-radius: 12px;
+    margin: 20px auto;
+    display: block;
+}
+
+ol, ul {
+    text-align: left;
+    display: inline-block;
+    margin: 20px auto;
+    font-size: 25px;
+}
